@@ -1,0 +1,24 @@
+Breast Cancer Prediction System - Submission Details
+=====================================================
+
+Name: Ogundare Deborah
+
+Matric Number: 23AG032719
+
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+
+Model Persistence Method: Joblib
+
+Live URL of Hosted Application: [Your Streamlit/Render URL]
+Example: https://your-app-name.streamlit.app
+
+GitHub Repository Link: [Your GitHub Repository URL]
+Example: https://github.com/yourusername/BreastCancer_Project_YourName_MatricNo
+
+=====================================================
+Project Details:
+- Selected Features: radius_mean, texture_mean, area_mean, concavity_mean, symmetry_mean
+- Model: Support Vector Machine with RBF kernel
+- Framework: Streamlit
+- Deployment Platform: [Streamlit Cloud / Render.com / PythonAnywhere]
+=====================================================
